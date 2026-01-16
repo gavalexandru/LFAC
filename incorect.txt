@@ -1,0 +1,33 @@
+int a;
+int a;
+float b;
+string c;
+bool d;
+
+int f(int x, int y){
+int sum;
+sum=x+y;
+return sum;
+}
+
+class Object{
+int a;
+int b;
+int f(int x, int y){
+int sum;
+sum=x+y;
+return sum;
+ }
+}
+
+Object obj = new Object();
+
+start
+a=2+obj1.d+obj.c+obj.d+obj.g(a,a)+obj.f(b,b)+b+c+d+k;
+if(a==2){
+b=3.5;
+}
+c="abcd";
+d=true;
+a=2*f(a,f(a,f(a,a)));
+end

@@ -1,0 +1,29 @@
+int a;
+int b;
+bool c;
+string d;
+string e;
+int sum(int a, int b){
+int ans;
+ans=0;
+while(a!=0){
+ans=ans+a%10;
+a=a/10;
+}
+while(b!=0){
+ans=ans+b%10;
+b=b/10;
+}
+return ans;
+}
+
+start
+a=111;
+b=222;
+c=true;
+Print(c);
+d="ana";
+e="conda";
+Print(d+e);
+Print(2*sum(a,b));
+end
